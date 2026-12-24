@@ -1,0 +1,26 @@
+{
+  "dst": "D:\\DATA\\T6T7\\Array\\ultralytics\\datasets\\ito_pose_50x",
+  "data_yaml": "D:\\DATA\\T6T7\\Array\\ultralytics\\datasets\\ito_pose_50x\\data.yaml",
+  "classes": [
+    "CUT",
+    "ITO_REMOVE",
+    "Line_Point"
+  ],
+  "kpt_shape": [
+    2,
+    3
+  ],
+  "images": {
+    "train": 9,
+    "val": 2
+  },
+  "background_images": 0,
+  "instances": {
+    "CUT": 18,
+    "ITO_REMOVE": 15,
+    "Line_Point": 2
+  },
+  "instances_without_kpts": 0,
+  "skipped_files": 0,
+  "warnings": 0
+}

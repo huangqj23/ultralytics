@@ -1,0 +1,15 @@
+# YOLO-pose 数据集配置 (自动生成)
+# 类别: 0=CUT, 1=ITO_REMOVE
+# 关键点顺序: ['HeadCenter', 'TailCenter']
+
+path: /data2/autorepair/ruanzhifeng/yk_work/ultralytics/TEST_DATA_POSE
+train: Train/images
+val: Val/images
+
+# 类别
+nc: 3
+names: ['CUT', 'ITO_REMOVE', 'Line_Point']
+
+# 关键点
+kpt_shape: [2, 3]
+flip_idx: [0, 1]

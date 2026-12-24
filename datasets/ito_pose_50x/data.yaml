@@ -1,0 +1,21 @@
+# YOLO-Pose 数据集配置 (由 scripts/labelme2yolo_pose.py 自动生成)
+# 不写 path: Ultralytics 以本文件所在目录为数据集根目录, 整个目录可直接拷贝到其他机器使用
+train: Train/images
+val: Val/images
+
+names:
+  0: CUT
+  1: ITO_REMOVE
+  2: Line_Point
+
+# 每个目标 2 个关键点, 每点 (x, y, visible)
+kpt_shape: [2, 3]
+
+# 每个类别的关键点名 (按槽位顺序), 训练时写入权重, predict_pose.py 输出关键点名时使用
+kpt_names:
+  0: [HeadCenter, TailCenter]
+  1: [HeadCenter, TailCenter]
+  2: [Center]
+
+# 不写 flip_idx: HeadCenter/TailCenter 按 "上→下 / 左→右" 定义, 任何翻转都会破坏这个约定.
+# 缺少 flip_idx 时 Ultralytics 会自动关闭 fliplr / flipud 增强.
